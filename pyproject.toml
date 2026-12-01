@@ -43,21 +43,17 @@ all = ["sunkit_image[watroo]"]
 watroo = ["watroo"]
 tests = [
   "sunkit_image[all]",
-  "dask",
-<<<<<<<
-  "pytest-astropy",
-  "pytest-mpl",
-  "pytest-xdist",
-  "sunpy[data,net]>=7.0.0",
-=======
-
-[project.optional-dependencies]
-tests = [
+  "dask>=2024.12.0",
   "pytest>=8.3.0",
-  "pytest-doctestplus>=1.7.1",
+  "pytest-arraydiff>=0.5",
   "pytest-cov>=5.0.0",
+  "pytest-doctestplus>=1.7.1",
+  "pytest-filter-subpackage>=0.1.2",
+  "pytest-mock>=3.17",
+  "pytest-mpl>=0.18.0",
+  "pytest-remotedata>=0.4.1",
   "pytest-xdist>=3.6.1",
->>>>>>>
+  "sunpy[data,net]>=7.0.0",
 ]
 docs = [
   "sphinx",
